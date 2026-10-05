@@ -1,3 +1,5 @@
+import util.JavaUtility;
+
 public class MaxMinArray {
     public static void main(String[] args) {
         System.out.println("Welcome to the minimum maximum finder.");

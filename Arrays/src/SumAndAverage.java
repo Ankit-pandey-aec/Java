@@ -1,3 +1,5 @@
+import util.JavaUtility;
+
 public class SumAndAverage {
     public static void main(String[] args) {
         System.out.println("Welcome to sum and average calculator...\n");

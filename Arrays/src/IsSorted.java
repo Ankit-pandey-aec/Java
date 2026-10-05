@@ -1,3 +1,5 @@
+import util.JavaUtility;
+
 public class IsSorted {
     public static void main(String[] args) {
         int[] myArr = JavaUtility.inputArray();
